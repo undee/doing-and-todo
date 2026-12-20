@@ -15,3 +15,4 @@
 | 005 | 2026-07-06 | **gaas_gl完成税务申报及账簿骨架**|  [``DeepSeek财务团队招聘与gaas_gl架构分析报告.md``](./docs/DeepSeek财务团队招聘与gaas_gl架构分析报告.md) | ✅ 已完成 |
 | 006 | 2026-07-06 | **实是求是的客观的冷冰的 标准**|  [``技术出路讨论与gaas_gl定位分析报告.md``](./docs/技术出路讨论与gaas_gl定位分析报告.md) | ✅ 已完成 |
 | 007 | 2026-09-19 | **税总21号文APP**|  [````]((https://undee.github.io/Offshore_Trust_Individual_Income_Tax_for_Dummies/)) | ✅ 已完成 |
+| 008 | 2026-12-20 | **五_996 语义审计作业系统_产品推介书**|  [````](./docs/五_996 语义审计作业系统_产品推介书.docx) | ✅ 已完成 |
